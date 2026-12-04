@@ -226,7 +226,7 @@ function StaticSection() {
             GitHub Repository
           </a>
           <a
-            href="https://rtuthaya.staff.uom.lk/resources/dataset/44"
+            href="https://huggingface.co/datasets/aaivu-labs/SiTa"
             className="bg-green-500 text-white py-2 px-4 rounded-lg shadow-md hover:bg-green-600 transition"
             target="_blank"
             rel="noopener noreferrer"
